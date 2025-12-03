@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: da2a5bfc8f62c41e8ad989c97bd3886e
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 146046
+  packageName: Create with Code | Challenge 4 - Soccer Scripting
+  packageVersion: 1.0
+  assetPath: Assets/Challenge 4/Scripts/EnemyX.cs
+  uploadId: 340160

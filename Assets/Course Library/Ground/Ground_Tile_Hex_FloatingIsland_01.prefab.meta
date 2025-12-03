@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 961be46ca9a355943ae3f65c47741bb0
+timeCreated: 1520391293
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 146046
+  packageName: Create with Code | Challenge 4 - Soccer Scripting
+  packageVersion: 1.0
+  assetPath: Assets/Course Library/Ground/Ground_Tile_Hex_FloatingIsland_01.prefab
+  uploadId: 340160

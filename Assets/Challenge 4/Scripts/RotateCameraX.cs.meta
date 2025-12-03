@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 744266f074b3f4235a838c7c53aa326b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 146046
+  packageName: Create with Code | Challenge 4 - Soccer Scripting
+  packageVersion: 1.0
+  assetPath: Assets/Challenge 4/Scripts/RotateCameraX.cs
+  uploadId: 340160
